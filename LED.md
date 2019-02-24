@@ -3,7 +3,7 @@ _This library allows to manage a LED._
 ### Structure
 | Method         | Type        | Description                                     | Returns  | Parameters                |
 | ---            | ---         | ---                                             | ---      | ---                       |
-| `LED()`        | Constructor | _Creates a **new instance** of the class LED._  | `void`   | `int pin`                 |
+| `LED()`        | Constructor | _Creates a new instance of the class LED._      | `void`   | `int pin`                 |
 | `on()`         | Method      | _**Turns on** the LED._                         | `void`   |                           |
 | `off()`        | Method      | _**Turns off** the LED._                        | `void`   |                           |
 | `brightness()` | Method      | _**Sets the brightness** of the LED._           | `void`   | `int light`<br>`int time` |
