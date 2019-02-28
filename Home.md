@@ -6,7 +6,7 @@ _This library allows to manage a LED._
 | `LED()`        | Constructor | _Creates a new instance<br>of the class LED._      | `void`   | `int pin`                 |
 | `on()`         | Method      | _**Turns on** the LED._                         | `void`   |                           |
 | `off()`        | Method      | _**Turns off** the LED._                        | `void`   |                           |
-| `brightness()` | Method      | _**Sets the brightness** of the LED._           | `void`   | `int light`<br>`int time` |
+| `brightness()` | Method      | _**Sets the brightness**<br>of the LED._           | `void`   | `int light`<br>`int time` |
 | `blink()`      | Method      | _**Blinks**_ the LED.                           | `void`   | `int time`                |
 | `fadeIn()`     | Method      | _Creates a **fade-in effect**<br>on the LED._      | `void`   | `int time`                |
 | `fadeOut()`    | Method      | _Creates a **fade-out effect**<br>on the LED._     | `void`   | `int time`                |
