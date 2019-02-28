@@ -11,4 +11,4 @@ _This library allows to manage a LED._
 | `fadeIn()`     | Method      | _Creates a **fade-in effect** on the LED._      | `void`   | `int time`                |
 | `fadeOut()`    | Method      | _Creates a **fade-out effect** on the LED._     | `void`   | `int time`                |
 |`sendMorseCode()`|Method      | _Simulates the Morse code<br>with LED light signals._|`void`| `Morse morse`<br>`int time` |
-| `toString()`   | Method      | _Returns the information about the LED object._ | `String` |                           |
+| `toString()`   | Method      | _Returns the information<br>about the LED object._ | `String` |                           |
