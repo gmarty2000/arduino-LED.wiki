@@ -3,12 +3,12 @@ _This library allows to manage a LED._
 ### Structure
 | Method         | Type        | Description                                     | Returns  | Parameters                |
 | ---            | ---         | ---                                             | ---      | ---                       |
-| `LED()`        | Constructor | _Creates a new instance of the class LED._      | `void`   | `int pin`                 |
+| `LED()`        | Constructor | _Creates a new instance<br>of the class LED._      | `void`   | `int pin`                 |
 | `on()`         | Method      | _**Turns on** the LED._                         | `void`   |                           |
 | `off()`        | Method      | _**Turns off** the LED._                        | `void`   |                           |
 | `brightness()` | Method      | _**Sets the brightness** of the LED._           | `void`   | `int light`<br>`int time` |
 | `blink()`      | Method      | _**Blinks**_ the LED.                           | `void`   | `int time`                |
 | `fadeIn()`     | Method      | _Creates a **fade-in effect** on the LED._      | `void`   | `int time`                |
 | `fadeOut()`    | Method      | _Creates a **fade-out effect** on the LED._     | `void`   | `int time`                |
-|`sendMorseCode()`|Method      | _Simulates the Morse code with LED light signals._|`void`| `Morse morse`<br>`int time` |
+|`sendMorseCode()`|Method      | _Simulates the Morse code<br>with LED light signals._|`void`| `Morse morse`<br>`int time` |
 | `toString()`   | Method      | _Returns the information about the LED object._ | `String` |                           |
