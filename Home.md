@@ -1,5 +1,8 @@
 # LED
 _This library allows to manage a LED._
+## List of all versions
+- [Latest Version (Version 1.1.0)](#version-110)
+- [Version 1.0.0](#version-100)
 ### Version 1.1.0
 | Method         | Type        | Description                                     | Returns  | Parameters                |
 | ---            | ---         | ---                                             | ---      | ---                       |
